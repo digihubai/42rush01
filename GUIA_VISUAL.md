@@ -1,6 +1,6 @@
-# 🎯 GUÍA VISUAL COMPLETA - RUSH-01
+# GUÍA VISUAL COMPLETA - RUSH-01
 
-## 📂 ESTRUCTURA DEL PROYECTO
+## ESTRUCTURA DEL PROYECTO
 
 ```
 rush-01/
@@ -12,7 +12,7 @@ rush-01/
 
 ---
 
-## 🔄 CONEXIÓN ENTRE ARCHIVOS
+## CONEXIÓN ENTRE ARCHIVOS
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -39,7 +39,7 @@ rush-01/
 
 ---
 
-## 🚀 FLUJO COMPLETO DEL PROGRAMA
+## FLUJO COMPLETO DEL PROGRAMA
 
 ```
 USUARIO EJECUTA:
@@ -104,7 +104,7 @@ USUARIO EJECUTA:
 
 ---
 
-## 📊 INTERPRETACIÓN DE LAS 16 RESTRICCIONES
+## INTERPRETACIÓN DE LAS 16 RESTRICCIONES
 
 ```
 Entrada: "4 3 2 1 1 2 2 2 4 3 2 1 1 2 2 2"
@@ -146,7 +146,7 @@ Columnas:
 
 ---
 
-## 🔢 CÓMO FUNCIONA count_visible()
+## CÓMO FUNCIONA count_visible()
 
 ### Ejemplo: Array [1, 3, 2, 4]
 
@@ -220,7 +220,7 @@ RESULTADO: 1 caja visible desde la derecha (solo el 4)
 
 ---
 
-## 🔄 ALGORITMO BACKTRACKING EXPLICADO
+## ALGORITMO BACKTRACKING EXPLICADO
 
 ```
 CONCEPTO:
@@ -289,7 +289,7 @@ Intento (hipotético) que falla:
 
 ---
 
-## 🧮 CONVERSIÓN POSICIÓN → FILA/COLUMNA
+## CONVERSIÓN POSICIÓN → FILA/COLUMNA
 
 ```
 pos = 0 a 15 (16 posiciones totales)
@@ -338,7 +338,7 @@ Visual completo:
 
 ---
 
-## 🎓 CONCEPTOS CLAVE
+## CONCEPTOS CLAVE
 
 ### 1. RECURSIÓN
 ```
@@ -380,7 +380,7 @@ grid[row][col] = 0;    ← No, deshacer
 
 ---
 
-## 🐛 MANEJO DE ERRORES
+## MANEJO DE ERRORES
 
 ```
 Error 1: Número de argumentos incorrecto
@@ -404,7 +404,7 @@ Error 3: Sin solución
 
 ---
 
-## ✅ COMPILACIÓN Y EJECUCIÓN
+## COMPILACIÓN Y EJECUCIÓN
 
 ```bash
 # Compilar
@@ -431,7 +431,7 @@ make re
 
 ---
 
-## 📚 RESUMEN DE FUNCIONES
+## RESUMEN DE FUNCIONES
 
 | Función | Archivo | Propósito |
 |---------|---------|-----------|
@@ -445,4 +445,4 @@ make re
 
 ---
 
-¡Buena suerte en la evaluación! 🚀
+
